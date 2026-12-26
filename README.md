@@ -310,4 +310,4 @@ Press `⌘U` in Xcode to execute the test suite (`PowerDSPTests` — 65 `@Test` 
 
 ## License
 
-Released under the [MIT License](LICENSE). Copyright © 2026 Harshvardhan Banerjee.
+Released under the [MIT License](LICENSE). Copyright © 2026 Harshvardhan.
