@@ -1,6 +1,6 @@
-# PowerampMac
+# PowerDSP
 
-**PowerampMac** is a native macOS audiophile music player inspired by Poweramp, engineered in pure Swift with **zero third-party dependencies**. Built on **SwiftUI**, **AppKit**, **SwiftData**, **AVFoundation**, **CoreAudio**, **AudioToolbox**, and **Accelerate**, it combines a Poweramp-style folder-first library and tactile DSP console with a lock-free, zero-allocation **64-bit real-time audio processing engine**, **bit-perfect DAC output management**, **ISO 226:2023 adaptive equal-loudness compensation**, **linear-phase FIR equalization**, and **atomic metadata editing**.
+**PowerDSP** is a native macOS audiophile music player inspired by Poweramp, engineered in pure Swift with **zero third-party dependencies**. Built on **SwiftUI**, **AppKit**, **SwiftData**, **AVFoundation**, **CoreAudio**, **AudioToolbox**, and **Accelerate**, it combines a Poweramp-style folder-first library and tactile DSP console with a lock-free, zero-allocation **64-bit real-time audio processing engine**, **bit-perfect DAC output management**, **ISO 226:2023 adaptive equal-loudness compensation**, **linear-phase FIR equalization**, and **atomic metadata editing**.
 
 > **Disclaimer:** This is an AI-assisted personal project, provided as-is. Originally built for my own personal use—while it should work on most setups, I make no guarantees about compatibility with other people's hardware, DACs, or audio configurations. I may or may not acknowledge or fix any issues or bug reports, as I don't plan to keep investing time and effort into maintaining or supporting hardware other than my own.
 
@@ -8,9 +8,9 @@
 
 ## Download
 
-Download the latest compiled `.dmg` from the [Releases](https://github.com/harshv-iit/PowerDSP-Mac/releases/latest) page, drag **PowerampMac** into **Applications**, and launch it.
+Download the latest compiled `.dmg` from the [Releases](https://github.com/harshv-iit/PowerDSP-Mac/releases/latest) page, drag **PowerDSP** into **Applications**, and launch it.
 
-*(Since the app isn't notarized with a paid Apple Developer ID, go to **System Settings → Privacy & Security → Open Anyway** on first launch, or run `xattr -cr /Applications/PowerampMac.app`.)*
+*(Since the app isn't notarized with a paid Apple Developer ID, go to **System Settings → Privacy & Security → Open Anyway** on first launch, or run `xattr -cr /Applications/PowerDSP.app`.)*
 
 ---
 
@@ -49,7 +49,7 @@ Download the latest compiled `.dmg` from the [Releases](https://github.com/harsh
 
 ## Supported Audio Formats
 
-PowerampMac scans and plays the following extensions:
+PowerDSP scans and plays the following extensions:
 
 `flac` · `m4a` · `mp3` · `wav` · `wave` · `opus` · `ogg` · `oga`
 
@@ -216,10 +216,10 @@ AVAudioPlayerNode
 
 ```text
 Powerampformac/
-└── PowerampMac/
-    ├── PowerampMac.xcodeproj/
-    ├── PowerampMac/
-    │   ├── PowerampMacApp.swift              # App entry point, SwiftData container, menu commands
+└── PowerDSP/
+    ├── PowerDSP.xcodeproj/
+    ├── PowerDSP/
+    │   ├── PowerDSPApp.swift              # App entry point, SwiftData container, menu commands
     │   ├── Assets.xcassets/                  # App icon & accent color
     │   ├── Models/
     │   │   ├── LibraryFolder.swift           # SwiftData folder record
@@ -275,11 +275,11 @@ Powerampformac/
     │           ├── StereoWidthControlView.swift
     │           ├── SwipeableArtworkDeck.swift
     │           └── SyncedLyricsView.swift
-    ├── PowerampMacTests/
-    │   ├── PowerampMacTests.swift            # 65 Swift Testing (@Test) unit tests
+    ├── PowerDSPTests/
+    │   ├── PowerDSPTests.swift            # 65 Swift Testing (@Test) unit tests
     │   └── sample.opus                       # Audio parser fixture
-    └── PowerampMacUITests/
-        └── PowerampMacUITests.swift          # UI test target
+    └── PowerDSPUITests/
+        └── PowerDSPUITests.swift          # UI test target
 ```
 
 ---
@@ -299,12 +299,12 @@ The app target is configured with:
 - Outgoing network connections (`ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES`) — used for LRCLIB lyrics lookups
 
 ### Build & Run
-1. Open `PowerampMac/PowerampMac.xcodeproj` in Xcode.
-2. Select the **PowerampMac** scheme and a macOS destination (**My Mac**).
+1. Open `PowerDSP/PowerDSP.xcodeproj` in Xcode.
+2. Select the **PowerDSP** scheme and a macOS destination (**My Mac**).
 3. Build and run with `⌘R`.
 
 ### Running Tests
-Press `⌘U` in Xcode to execute the test suite (`PowerampMacTests` — 65 `@Test` cases covering the DSP kernels, audio parsers, ReplayGain, metadata editing, and transition logic, plus `PowerampMacUITests`).
+Press `⌘U` in Xcode to execute the test suite (`PowerDSPTests` — 65 `@Test` cases covering the DSP kernels, audio parsers, ReplayGain, metadata editing, and transition logic, plus `PowerDSPUITests`).
 
 ---
 
