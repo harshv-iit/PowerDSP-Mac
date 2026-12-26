@@ -1,4 +1,15 @@
-# PowerDSP
+<div align="center">
+  <img src="screenshots/app-icon.png" width="112" height="112" alt="PowerDSP icon" />
+  <h1>PowerDSP</h1>
+  <p><strong>Native macOS audiophile music player with a lock-free 64-bit DSP engine and zero external dependencies.</strong></p>
+  <p>
+    <a href="https://github.com/harshv-iit/PowerDSP-Mac/releases/latest"><strong>⬇ Download Latest</strong></a> ·
+    <a href="#screenshots">Screenshots</a> ·
+    <a href="#real-time-64-bit-dsp-signal-chain">DSP Engine</a> ·
+    <a href="SECURITY.md">Security</a>
+  </p>
+  <p><strong>macOS 15.0+</strong> · <strong>Pure Swift</strong> · <strong>MIT License</strong></p>
+</div>
 
 **PowerDSP** is a native macOS audiophile music player inspired by Poweramp, engineered in pure Swift with **zero third-party dependencies**. Built on **SwiftUI**, **AppKit**, **SwiftData**, **AVFoundation**, **CoreAudio**, **AudioToolbox**, and **Accelerate**, it combines a Poweramp-style folder-first library and tactile DSP console with a lock-free, zero-allocation **64-bit real-time audio processing engine**, **bit-perfect DAC output management**, **ISO 226:2023 adaptive equal-loudness compensation**, **linear-phase FIR equalization**, and **atomic metadata editing**.
 
@@ -305,6 +316,13 @@ The app target is configured with:
 
 ### Running Tests
 Press `⌘U` in Xcode to execute the test suite (`PowerDSPTests` — 65 `@Test` cases covering the DSP kernels, audio parsers, ReplayGain, metadata editing, and transition logic, plus `PowerDSPUITests`).
+
+---
+
+## Related Projects
+
+- **[SystemWideDSP](https://github.com/harshv-iit/SystemWideDSP)** — Driverless system-wide audio DSP for macOS and Android (32-band PEQ, M/S width, BS2B crossfeed, Dattorro plate reverb).
+- **[Levi-DSP](https://github.com/harshv-iit/Levi-DSP)** — Standalone Android music player bringing PowerDSP's C++ DSP pipeline and `libsoxr` 48 kHz resampling to Android.
 
 ---
 
