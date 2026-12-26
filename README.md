@@ -2,7 +2,7 @@
 
 **PowerampMac** is a native macOS audiophile music player inspired by Poweramp, engineered in pure Swift with **zero third-party dependencies**. Built on **SwiftUI**, **AppKit**, **SwiftData**, **AVFoundation**, **CoreAudio**, **AudioToolbox**, and **Accelerate**, it combines a Poweramp-style folder-first library and tactile DSP console with a lock-free, zero-allocation **64-bit real-time audio processing engine**, **bit-perfect DAC output management**, **ISO 226:2023 adaptive equal-loudness compensation**, **linear-phase FIR equalization**, and **atomic metadata editing**.
 
-> **Disclaimer:** This app was vibecoded and originally built purely for my own personal use. While it should probably work on most setups, I make no guarantees about compatibility with other people's hardware, DACs, or audio configurations. I may or may not acknowledge or fix any issues or bug reports, as I don't plan to keep investing time and effort into maintaining or supporting hardware other than my own.
+> **Disclaimer:** This is an AI-assisted personal project, provided as-is. Originally built for my own personal use—while it should work on most setups, I make no guarantees about compatibility with other people's hardware, DACs, or audio configurations. I may or may not acknowledge or fix any issues or bug reports, as I don't plan to keep investing time and effort into maintaining or supporting hardware other than my own.
 
 ---
 
