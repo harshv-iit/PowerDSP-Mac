@@ -215,7 +215,7 @@ AVAudioPlayerNode
 ## Project Structure
 
 ```text
-Powerampformac/
+PowerDSP-Mac/
 └── PowerDSP/
     ├── PowerDSP.xcodeproj/
     ├── PowerDSP/
