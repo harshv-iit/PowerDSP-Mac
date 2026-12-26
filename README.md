@@ -8,7 +8,7 @@
 
 ## Download
 
-Download the latest compiled `.dmg` from the [Releases](https://github.com/harshv-iit/Musicplayer-Based-off-Poweramp-For-Mac/releases/latest) page, drag **PowerampMac** into **Applications**, and launch it.
+Download the latest compiled `.dmg` from the [Releases](https://github.com/harshv-iit/PowerDSP-Mac/releases/latest) page, drag **PowerampMac** into **Applications**, and launch it.
 
 *(Since the app isn't notarized with a paid Apple Developer ID, go to **System Settings → Privacy & Security → Open Anyway** on first launch, or run `xattr -cr /Applications/PowerampMac.app`.)*
 
